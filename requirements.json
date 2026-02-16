@@ -1,0 +1,30 @@
+{
+  "name": "twitter",
+  "displayName": "Twitter/X",
+  "description": "Post tweets, manage engagement, analytics, and account management on Twitter/X",
+  "version": "1.0.0",
+  "author": "lobstash",
+  "envVars": [
+    {
+      "name": "TWITTER_ACCESS_TOKEN",
+      "description": "Twitter OAuth access token for authenticated API calls",
+      "required": true
+    },
+    {
+      "name": "TWITTER_ACCESS_SECRET",
+      "description": "Twitter OAuth access secret for authenticated API calls",
+      "required": true
+    },
+    {
+      "name": "TWITTER_API_KEY",
+      "description": "Twitter API consumer key for application authentication",
+      "required": true
+    },
+    {
+      "name": "TWITTER_API_SECRET",
+      "description": "Twitter API consumer secret for application authentication",
+      "required": true
+    }
+  ],
+  "postInstall": "npm install"
+}
